@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Replace skholidays.example with the live production domain before deployment. -->
+  <url><loc>https://skholidays.example/</loc></url>
+  <url><loc>https://skholidays.example/pages/about.html</loc></url>
+  <url><loc>https://skholidays.example/pages/services.html</loc></url>
+  <url><loc>https://skholidays.example/pages/destinations.html</loc></url>
+  <url><loc>https://skholidays.example/pages/contact.html</loc></url>
+  <url><loc>https://skholidays.example/pages/privacy-policy.html</loc></url>
+  <url><loc>https://skholidays.example/pages/terms-and-conditions.html</loc></url>
+  <url><loc>https://skholidays.example/pages/blog.html</loc></url>
+  <url><loc>https://skholidays.example/pages/blog-theni-to-kodaikanal.html</loc></url>
+  <url><loc>https://skholidays.example/pages/blog-outstation-cab-checklist.html</loc></url>
+</urlset>

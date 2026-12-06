@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">SK Holidays Theni Outstation Cabs</title>
+  <desc id="description">Private Dzire cab enquiries from Theni district, Tamil Nadu.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0754b8"/>
+      <stop offset="1" stop-color="#07377f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <circle cx="1050" cy="80" r="220" fill="none" stroke="#08b9e8" stroke-opacity=".3" stroke-width="32"/>
+  <path d="M715 395h405l-42-90c-9-20-29-33-52-33H827c-23 0-43 13-52 33l-60 90Zm-30 30v70h52v-42h360v42h52v-70c0-22-18-40-40-40H725c-22 0-40 18-40 40Zm80 28a35 35 0 1 1 0 70 35 35 0 0 1 0-70Zm282 0a35 35 0 1 1 0 70 35 35 0 0 1 0-70Z" fill="#fff"/>
+  <text x="84" y="215" fill="#fff" font-family="Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="6">THENI OUTSTATION CABS</text>
+  <text x="78" y="330" fill="#fff" font-family="Arial, sans-serif" font-size="86" font-weight="800">SK Holidays</text>
+  <text x="84" y="395" fill="#c6f5ff" font-family="Arial, sans-serif" font-size="34">Private Dzire cab enquiries</text>
+  <text x="84" y="450" fill="#c6f5ff" font-family="Arial, sans-serif" font-size="27">Vadagarai · Periyakulam · Theni District</text>
+</svg>

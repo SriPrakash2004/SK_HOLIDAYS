@@ -1,0 +1,10 @@
+{
+  "name": "SK Holidays - Theni Outstation Cabs",
+  "short_name": "SK Holidays",
+  "description": "Private outstation cab enquiries from Theni district, Tamil Nadu.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#0754B8",
+  "lang": "en-IN"
+}
