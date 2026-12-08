@@ -81,4 +81,53 @@
     url.hash = 'booking';
     link.href = url.href;
   });
+
+  const revealSelectors = [
+    '.hero-copy',
+    '.hero-visual',
+    '.page-hero .container',
+    '.section-heading',
+    '.route-card',
+    '.service-card',
+    '.why-grid > article',
+    '.blog-card',
+    '.blog-list-card',
+    '.feature-grid > article',
+    '.contact-card',
+    '.route-list > article',
+    '.content-grid > *',
+    '.contact-layout > *',
+    '.car-layout > *',
+    '.booking-layout > *',
+    '.two-column > *',
+    '.blog-article',
+    '.policy-copy'
+  ];
+  const revealTargets = document.querySelectorAll(revealSelectors.join(','));
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (revealTargets.length && 'IntersectionObserver' in window && !prefersReducedMotion) {
+    document.documentElement.classList.add('has-scroll-reveal');
+    revealTargets.forEach((element) => {
+      element.dataset.scrollReveal = '';
+    });
+
+    document.querySelectorAll('.route-grid, .service-grid, .why-grid, .blog-card-grid, .blog-list, .feature-grid, .contact-page-grid').forEach((group) => {
+      Array.from(group.children).forEach((element, index) => {
+        if (element.hasAttribute('data-scroll-reveal')) {
+          element.style.setProperty('--reveal-delay', `${Math.min(index, 4) * 70}ms`);
+        }
+      });
+    });
+
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+
+    revealTargets.forEach((element) => revealObserver.observe(element));
+  }
 })();
