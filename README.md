@@ -37,7 +37,7 @@ The calendar reads `availability.json` over HTTP. Opening the HTML directly usin
 
 ## Launch and local SEO
 
-The production domain has not been supplied yet. Before launch, replace `https://skholidays.example` with the final HTTPS domain in every page's canonical and Open Graph URLs, the BlogPosting structured data, `assets/js/seo.js`, `robots.txt` and `sitemap.xml`. The competitor website is not used as SK Holidays' domain. The current business location and service area content is Vadagarai, Periyakulam, Theni District, Tamil Nadu.
+The production domain is `https://skholidays.netlify.app`. Canonical and Open Graph URLs, BlogPosting structured data, `assets/js/seo.js`, `robots.txt` and `sitemap.xml` are configured for this domain. The competitor website is not used as SK Holidays' domain. The current business location and service area content is Vadagarai, Periyakulam, Theni District, Tamil Nadu.
 
 The gallery and blog use optimized JPEG versions of the supplied car photos to keep page loads lighter; the original PNG files remain in `assets/images/`.
 
@@ -47,7 +47,7 @@ The contact email and phone numbers are already shown in the site. Confirm the W
 
 ## Main pages
 
-- `index.html` — homepage, booking calendar and vehicle gallery.
-- `pages/` — separate about, service, destination, contact, policy, terms, blog index and blog detail pages.
-- `availability.json` — manually maintained booked dates and date ranges.
-- `assets/css/` and `assets/js/` — shared styles and page interactions.
+- `index.html` â€” homepage, booking calendar and vehicle gallery.
+- `pages/` â€” separate about, service, destination, contact, policy, terms, blog index and blog detail pages.
+- `availability.json` â€” manually maintained booked dates and date ranges.
+- `assets/css/` and `assets/js/` â€” shared styles and page interactions.

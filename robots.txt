@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace the placeholder domain after the production domain is known.
-Sitemap: https://skholidays.example/sitemap.xml
+Sitemap: https://skholidays.netlify.app/sitemap.xml

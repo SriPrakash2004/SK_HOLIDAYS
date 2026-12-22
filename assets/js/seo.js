@@ -1,15 +1,15 @@
 /*
  * Central, public configuration for SK Holidays contact links and canonical URLs.
- * Before launch, replace `productionDomain` and confirm `whatsappNumber` is the
- * number connected to the business WhatsApp account. Essential SEO metadata is
- * deliberately written into each HTML page, not injected with JavaScript.
+ * Confirm `whatsappNumber` is the number connected to the business WhatsApp
+ * account. Essential SEO metadata is deliberately written into each HTML page,
+ * not injected with JavaScript.
  */
 window.SK_HOLIDAYS_CONFIG = Object.freeze({
   whatsappNumber: '917395877421',
   primaryPhone: '+917395877421',
   alternatePhone: '+919965044821',
   email: 'santhanakrishnan374@gmail.com',
-  productionDomain: 'https://skholidays.example'
+  productionDomain: 'https://skholidays.netlify.app'
 });
 
 (() => {

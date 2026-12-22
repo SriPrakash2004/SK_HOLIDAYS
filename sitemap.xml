@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Replace skholidays.example with the live production domain before deployment. -->
-  <url><loc>https://skholidays.example/</loc></url>
-  <url><loc>https://skholidays.example/pages/about.html</loc></url>
-  <url><loc>https://skholidays.example/pages/services.html</loc></url>
-  <url><loc>https://skholidays.example/pages/destinations.html</loc></url>
-  <url><loc>https://skholidays.example/pages/contact.html</loc></url>
-  <url><loc>https://skholidays.example/pages/privacy-policy.html</loc></url>
-  <url><loc>https://skholidays.example/pages/terms-and-conditions.html</loc></url>
-  <url><loc>https://skholidays.example/pages/blog.html</loc></url>
-  <url><loc>https://skholidays.example/pages/blog-theni-to-kodaikanal.html</loc></url>
-  <url><loc>https://skholidays.example/pages/blog-outstation-cab-checklist.html</loc></url>
-  <url><loc>https://skholidays.example/pages/blog-theni-cab-trip-planning.html</loc></url>
-  <url><loc>https://skholidays.example/pages/blog-theni-to-madurai.html</loc></url>
+  <url><loc>https://skholidays.netlify.app/</loc></url>
+  <url><loc>https://skholidays.netlify.app/pages/about.html</loc></url>
+  <url><loc>https://skholidays.netlify.app/pages/services.html</loc></url>
+  <url><loc>https://skholidays.netlify.app/pages/destinations.html</loc></url>
+  <url><loc>https://skholidays.netlify.app/pages/contact.html</loc></url>
+  <url><loc>https://skholidays.netlify.app/pages/privacy-policy.html</loc></url>
+  <url><loc>https://skholidays.netlify.app/pages/terms-and-conditions.html</loc></url>
+  <url><loc>https://skholidays.netlify.app/pages/blog.html</loc></url>
+  <url><loc>https://skholidays.netlify.app/pages/blog-theni-to-kodaikanal.html</loc></url>
+  <url><loc>https://skholidays.netlify.app/pages/blog-outstation-cab-checklist.html</loc></url>
+  <url><loc>https://skholidays.netlify.app/pages/blog-theni-cab-trip-planning.html</loc></url>
+  <url><loc>https://skholidays.netlify.app/pages/blog-theni-to-madurai.html</loc></url>
 </urlset>
